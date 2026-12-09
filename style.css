@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: white; color: black; font: 16px "Times New Roman", serif; }
+main { width: 522px; max-width: calc(100% - 32px); margin: 8px auto 70px; }
+h1 { font-size: 34px; text-align: center; margin: 8px -40px 24px; white-space: nowrap; }
+label { display: block; margin: 0 0 10px; }
+input, textarea { display: block; width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font: 14px Arial, sans-serif; }
+input { height: 39px; }
+textarea { height: 222px; resize: vertical; }
+input[type=submit] { width: 96%; color: white; background: black; cursor: pointer; margin-top: 3px; }
+@media (max-width: 580px) { h1 { white-space: normal; margin-left: 0; margin-right: 0; font-size: 28px; } }
